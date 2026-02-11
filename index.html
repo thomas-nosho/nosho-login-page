@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Nosho (Preview)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .nosho-login-bg {
+            position: relative;
+        }
+        .nosho-login-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(40px);
+            opacity: 0.9;
+            mix-blend-mode: multiply;
+            pointer-events: none;
+        }
+        .nosho-login-orb--1 {
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle at 30% 30%, #F4872C, #FFB469);
+            top: -140px;
+            left: -280px;
+            animation: noshoFloat1 22s ease-in-out infinite alternate;
+        }
+        .nosho-login-orb--2 {
+            width: 380px;
+            height: 380px;
+            background: radial-gradient(circle at 70% 30%, #FFD9A8, #FFEFD8);
+            top: 40%;
+            right: -120px;
+            animation: noshoFloat2 26s ease-in-out infinite alternate;
+        }
+        .nosho-login-orb--3 {
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle at 50% 50%, #FFE3C1, #FFFFFF);
+            bottom: -120px;
+            left: 30%;
+            animation: noshoFloat3 30s ease-in-out infinite alternate;
+        }
+        @keyframes noshoFloat1 {
+            0%   { transform: translate3d(0, 0, 0) scale(1); }
+            50%  { transform: translate3d(40px, 40px, 0) scale(1.05); }
+            100% { transform: translate3d(20px, 80px, 0) scale(1.08); }
+        }
+        @keyframes noshoFloat2 {
+            0%   { transform: translate3d(0, 0, 0) scale(1); }
+            50%  { transform: translate3d(-40px, -40px, 0) scale(1.08); }
+            100% { transform: translate3d(-10px, -80px, 0) scale(1.04); }
+        }
+        @keyframes noshoFloat3 {
+            0%   { transform: translate3d(0, 0, 0) scale(1); }
+            50%  { transform: translate3d(-30px, 20px, 0) scale(1.06); }
+            100% { transform: translate3d(30px, -20px, 0) scale(1.02); }
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-[#FDFDFC] text-[#1b1b18]">
+    <div class="nosho-login-bg flex min-h-screen flex-col lg:flex-row mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-10 lg:py-16 gap-10 lg:gap-16">
+        <div class="nosho-login-orb nosho-login-orb--1"></div>
+        <div class="nosho-login-orb nosho-login-orb--2"></div>
+        <div class="nosho-login-orb nosho-login-orb--3"></div>
+        <!-- Colonne gauche -->
+        <section class="flex-1 flex flex-col justify-center">
+            <div class="flex items-center gap-3 mb-6">
+                <svg class="h-10 w-10" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="6" fill="#F97316"/>
+                    <path d="M10 10.0001C10 8.89551 10.8954 8.00009 12 8.00009C13.1046 8.00009 14 8.89551 14 10.0001V22.0001C14 23.1047 13.1046 24.0001 12 24.0001C10.8954 24.0001 10 23.1047 10 22.0001V10.0001Z" fill="white"/>
+                    <path d="M16 10.0001C16 8.89551 16.8954 8.00009 18 8.00009C19.1046 8.00009 20 8.89551 20 10.0001V22.0001C20 23.1047 19.1046 24.0001 18 24.0001C16.8954 24.0001 16 23.1047 16 22.0001V10.0001Z" fill="white"/>
+                    <path d="M22 10.0001C22 8.89551 22.8954 8.00009 24 8.00009C25.1046 8.00009 26 8.89551 26 10.0001V16.0001C26 17.1047 25.1046 18.0001 24 18.0001C22.8954 18.0001 22 17.1047 22 16.0001V10.0001Z" fill="white"/>
+                </svg>
+                <span class="text-xs font-medium tracking-[0.25em] uppercase text-[#706f6c]">
+                    Confirmations intelligentes
+                </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-medium leading-tight">
+                Moins de rendez-vous manqués,
+                <span class="block text-[#F4872C]">
+                    plus de temps pour vos patients.
+                </span>
+            </h1>
+            <p class="mt-4 text-sm sm:text-base text-[#706f6c] max-w-xl">
+                Nosho confirme automatiquement vos rendez-vous par appel IA et SMS, détecte les annulations en avance et remplit vos créneaux libres.
+            </p>
+            <dl class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl text-sm">
+                <div class="rounded-lg border border-[#F7B777] bg-white px-4 py-3 shadow-[0px_0px_1px_0px_rgba(0,0,0,0.03),0px_1px_2px_0px_rgba(0,0,0,0.06)] transition-transform transition-shadow duration-300 hover:-translate-y-1 hover:shadow-[0px_16px_35px_rgba(0,0,0,0.08)]">
+                    <dt class="font-medium text-[#1b1b18]">Réduisez les no-shows</dt>
+                    <dd class="mt-1 text-[#706f6c]">Jusqu'à 50 % de rendez-vous manqués en moins grâce aux confirmations automatiques 24h/24.</dd>
+                </div>
+                <div class="rounded-lg border border-[#F7B777] bg-white px-4 py-3 shadow-[0px_0px_1px_0px_rgba(0,0,0,0.03),0px_1px_2px_0px_rgba(0,0,0,0.06)] transition-transform transition-shadow duration-300 hover:-translate-y-1 hover:shadow-[0px_16px_35px_rgba(0,0,0,0.08)]">
+                    <dt class="font-medium text-[#1b1b18]">Libérez votre accueil</dt>
+                    <dd class="mt-1 text-[#706f6c]">Moins d'appels manuels, plus de disponibilité pour l'accueil patient et le suivi administratif.</dd>
+                </div>
+            </dl>
+        </section>
+        <!-- Colonne droite : carte de connexion -->
+        <section class="flex-1 flex items-center">
+            <div class="w-full max-w-md ml-auto rounded-2xl p-4 sm:p-6">
+            <div
+                class="shadow-[0px_10px_30px_rgba(0,0,0,0.06)] rounded-xl p-6 sm:p-8 border-t-4 border-t-[#F4872C]"
+                style="background: rgba(255, 255, 255, 0.78); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); border: 1px solid rgba(255, 255, 255, 0.8);"
+            >
+                <form class="space-y-7" onsubmit="return false">
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-[#1b1b18]">
+                            Email
+                        </label>
+                        <div class="mt-1">
+                            <input
+                                id="email"
+                                type="email"
+                                class="block w-full rounded-md border border-[#e3e3e0] bg-white px-3 py-2 text-sm text-[#1b1b18] placeholder-[#A1A09A] shadow-[0px_0px_1px_0px_rgba(0,0,0,0.03),0px_1px_2px_0px_rgba(0,0,0,0.06)] focus:border-orange-500 focus:outline-none focus:ring-1 focus:ring-orange-500"
+                            >
+                        </div>
+                    </div>
+                    <div>
+                        <label for="password" class="block text-sm font-medium text-[#1b1b18]">
+                            Mot de passe
+                        </label>
+                        <div class="mt-1 relative">
+                            <input
+                                id="password"
+                                type="password"
+                                class="block w-full rounded-md border border-[#e3e3e0] bg-white px-3 py-2 pr-10 text-sm text-[#1b1b18] placeholder-[#A1A09A] shadow-[0px_0px_1px_0px_rgba(0,0,0,0.03),0px_1px_2px_0px_rgba(0,0,0,0.06)] focus:border-orange-500 focus:outline-none focus:ring-1 focus:ring-orange-500"
+                            >
+                            <button
+                                type="button"
+                                class="absolute inset-y-0 right-0 flex items-center pr-3 text-[#706f6c] hover:text-[#1b1b18]"
+                            >
+                                <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <input
+                                id="remember"
+                                type="checkbox"
+                                class="h-4 w-4 rounded border-[#e3e3e0] text-orange-600 focus:ring-orange-500"
+                            >
+                            <label for="remember" class="ml-2 block text-sm text-[#1b1b18]">
+                                Se souvenir de moi
+                            </label>
+                        </div>
+                        <div class="text-sm">
+                            <a href="#" class="font-medium text-[#F4872C] underline underline-offset-4">
+                                Mot de passe oublié ?
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <button
+                            type="submit"
+                            class="inline-flex w-full justify-center items-center rounded-sm border border-[#F4872C] bg-[#F4872C] text-white px-5 py-2 text-sm font-medium leading-normal shadow-[0px_8px_20px_rgba(244,135,44,0.5)] hover:bg-[#d26b18] hover:border-[#d26b18] focus:outline-none focus:ring-1 focus:ring-orange-500"
+                        >
+                            Se connecter
+                        </button>
+                    </div>
+                </form>
+                <div class="mt-6">
+                    <div class="relative my-4">
+                        <div class="absolute inset-0 flex items-center">
+                            <div class="w-full border-t border-[#e3e3e0]"></div>
+                        </div>
+                        <div class="relative flex justify-center text-xs uppercase tracking-[0.2em]">
+                            <span class="bg-white px-3 text-[#706f6c]">
+                                Pas encore de compte ?
+                            </span>
+                        </div>
+                    </div>
+                    <a
+                        href="#"
+                        class="inline-flex w-full justify-center rounded-sm border border-[#19140035] bg-white px-5 py-2 text-sm font-medium text-[#1b1b18] hover:border-[#1915014a]"
+                    >
+                        Créer un compte Nosho
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
